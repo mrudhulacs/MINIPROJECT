@@ -219,9 +219,10 @@ We also acknowledge the developers and contributors of the open-source Python li
 
 ## Project Team
 
+- **Mrudhula CS**
 - **Sirisha P**
 - **Dhanashree A**
-- **Mrudhula CS**
+
 
 ## License
 
